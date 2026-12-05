@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {spawnSync} from 'node:child_process';
+import {ROOT,selectPosts,getSettings} from './db.js';
+const out=path.join(ROOT,'dist-public'),publicDir=path.join(ROOT,'public');
+fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});
+const posts=selectPosts().filter(p=>p.published);
+const safePosts=posts.map(p=>{const copy={...p};for(const key of ['media','cover','modalImage']){const value=copy[key];if(value&&!value.startsWith('http')){const src=path.resolve(ROOT,value);if(!src.startsWith(path.resolve(ROOT,'media')+path.sep))throw Error(`Caminho privado inválido em ${key}`);if(!fs.existsSync(src))throw Error(`Mídia publicada ausente: ${value}`);const name=path.basename(src);fs.mkdirSync(path.join(out,'media'),{recursive:true});fs.copyFileSync(src,path.join(out,'media',name));copy[key]=`media/${name}`}}return copy});
+const result=spawnSync(process.execPath,[path.join(ROOT,'node_modules','vite','bin','vite.js'),'build','--outDir',out],{cwd:ROOT,encoding:'utf8',stdio:'pipe'});if(result.status!==0)throw Error(result.stderr||result.stdout||'Falha na compilação pública');
+fs.writeFileSync(path.join(out,'posts.json'),JSON.stringify(safePosts));
+fs.writeFileSync(path.join(out,'settings.json'),JSON.stringify(getSettings()||{}));
+const main=path.join(out,'index.html');if(!fs.existsSync(main)||!fs.existsSync(path.join(out,'assets')))throw Error('A validação da exportação falhou.');
+for(const name of ['favicon.svg'])if(fs.existsSync(path.join(publicDir,name)))fs.copyFileSync(path.join(publicDir,name),path.join(out,name));
+const js=fs.readdirSync(path.join(out,'assets')).filter(x=>x.endsWith('.js'));if(!js.length)throw Error('Bundle JavaScript não encontrado.');
+console.log(`Exportação validada: ${safePosts.length} publicações publicadas em ${out}`);

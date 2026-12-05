@@ -1,0 +1,11 @@
+import {savePosts,putSettings,selectPosts} from './db.js';
+const demoPosts=[
+ {id:'demo-01',type:'photo',media:'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1080&q=84',caption:'Um respiro entre uma ideia e outra. Qual detalhe do seu dia merece virar lembrança?',published:true,order:0,likes:1280,showModal:false},
+ {id:'demo-02',type:'video',media:'https://videos.pexels.com/video-files/3195394/3195394-hd_1080_1920_25fps.mp4',cover:'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1080&q=80',caption:'Luz de fim de tarde, café recém-passado e uma lista de planos.',published:true,order:1,likes:954,showModal:true,modalTitle:'Gostou dessa prévia?',modalText:'Tem mais histórias esperando por você.',modalButton:'Ver novidades',modalUrl:'https://example.com'},
+ {id:'demo-03',type:'photo',media:'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1080&q=84',caption:'Escolhendo a trilha sonora para um fim de semana sem pressa.',published:true,order:2,likes:2104,showModal:false},
+ {id:'demo-04',type:'video',media:'https://videos.pexels.com/video-files/855028/855028-hd_1080_1920_25fps.mp4',cover:'https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1080&q=80',caption:'Um pequeno making of de hoje. Mais movimento, menos pressa.',published:true,order:3,likes:1733,showModal:false}
+];
+const defaultSettings={name:'Aninha Delarosa',description:'Momentos, ideias e histórias em movimento.',profile:'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=128&h=128&q=80',logo:'',accent:'#f43c87',links:[],cta:'Acompanhe',seoTitle:'Aninha Delarosa — momentos em movimento',seoDescription:'Prévia de histórias, momentos e ideias em movimento.',videoModalEnabled:true,videoModalImage:'',videoModalImageX:50,videoModalImageY:50,videoModalImageZoom:100,videoModalTitle:'Gostou dessa prévia?',videoModalText:'Tem mais histórias esperando por você. Continue explorando.',videoModalButton:'Ver novidades',videoModalUrl:'https://example.com'};
+if(selectPosts().length===0)savePosts(demoPosts.map(p=>({...p,media:p.media,cover:p.cover||'',published:true})));
+if(!process.env.NO_DEFAULT_SETTINGS)putSettings(defaultSettings);
+console.log('Banco local inicializado com dados neutros de demonstração.');

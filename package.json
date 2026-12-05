@@ -1,0 +1,32 @@
+{
+  "name": "aninha-delarosa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "admin": "node server/index.js",
+    "export": "node server/export.js",
+    "start": "npm run admin",
+    "setup": "node server/setup.js",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "better-sqlite3": "latest",
+    "express": "latest",
+    "lucide-react": "latest",
+    "motion": "latest",
+    "multer": "^2.5.0",
+    "react": "latest",
+    "react-dom": "latest",
+    "sharp": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "typescript": "latest"
+  }
+}
