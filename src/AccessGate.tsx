@@ -9,6 +9,7 @@ export function AgeGate({done, mode}: {done: () => void; mode: GateMode}) {
     <div className="age-card" role="status" aria-live="polite">
       {blocked && <div className="age-card-brand">aninha<span>delarosa</span></div>}
       {(blocked || error) && <div className="access-mark" aria-hidden="true"><span>×</span></div>}
+      {!blocked && !error && <div className="age-mark"><img src="/profile.webp" alt="Foto de perfil de Aninha Delarosa" /></div>}
       <p className="eyebrow">{blocked ? 'DISPONIBILIDADE' : error ? 'VERIFICAÇÃO DE ACESSO' : 'CONFIRMAÇÃO DE IDADE'}</p>
       <h1>{blocked ? 'Conteúdo indisponível' : error ? 'Não foi possível verificar o acesso' : 'Você tem 18 anos ou mais?'}</h1>
       <p className="muted">{blocked ? 'No momento, este conteúdo não está disponível para sua região.' : error ? 'Não foi possível verificar sua disponibilidade de acesso. Tente novamente.' : 'Este espaço apresenta prévias de conteúdo destinadas exclusivamente a adultos. Confirme sua idade para continuar.'}</p>
