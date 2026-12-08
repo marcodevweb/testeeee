@@ -20,18 +20,8 @@ function FinishModal({post,onClose}:{post:Post;onClose:()=>void}){const box=useR
 
 
 function Feed(){
-  const [gateState,setGateState]=useState<'idle'|'checking'|'blocked'|'error'>('idle');
-  const verifyAccess=async()=>{
-    setGateState('checking');
-    try{
-      const response=await fetch('/api/access/check',{method:'POST',credentials:'same-origin',cache:'no-store',signal:AbortSignal.timeout(8000)});
-      const result=await response.json().catch(()=>null);
-      if(response.status===403&&result?.status==='blocked'){setGateState('blocked');return}
-      if(!response.ok||result?.status!=='allowed')throw new Error('access check failed');
-      window.location.replace('https://whatsapp.com/channel/0029Vb9z7ElKgsNmwtsQTn1S');
-    }catch{setGateState('error')}
-  };
-  return <AgeGate mode={gateState} done={verifyAccess}/>;
+  const continueToChannel=()=>window.location.assign('https://whatsapp.com/channel/0029Vb9z7ElKgsNmwtsQTn1S');
+  return <AgeGate mode="idle" done={continueToChannel}/>;
 }
 function makePost():Post{return{id:crypto.randomUUID(),type:'photo',media:'',caption:'',published:false,order:0,likes:0,showModal:false,modalTitle:'A história continua.',modalText:'Explore mais momentos e novidades.',modalButton:'Continuar',modalUrl:''}}
 
