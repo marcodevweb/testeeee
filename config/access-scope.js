@@ -7,6 +7,15 @@ export function normalizeCity(value) {
     .replace(/[^a-z0-9]+/g, ' ').trim();
 }
 
-export function authorizationScope() {
-  return 'all-visitors';
+export function authorizationScope({country, region, city}) {
+  const countryCode = typeof country === 'string' ? country.trim().toUpperCase() : '';
+  if (!/^[A-Z]{2}$/.test(countryCode)) return '';
+  if (countryCode !== 'BR') return countryCode;
+  const state = typeof region === 'string' ? region.trim().toUpperCase() : '';
+  if (!/^[A-Z]{2}$/.test(state) || state === 'RJ') return '';
+  if (state === 'RS' || state === 'SC') {
+    const municipality = normalizeCity(city);
+    return municipality ? `BR|${state}|${municipality}` : '';
+  }
+  return `BR|${state}`;
 }

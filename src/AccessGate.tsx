@@ -28,9 +28,10 @@ export function PrivacyPage() {
     <div className="age-brand">aninha<span>delarosa</span></div>
     <article className="age-card privacy-page">
       <p className="eyebrow">PRIVACIDADE</p>
-      <h1>Privacidade e acesso</h1>
-      <p className="muted">O site não solicita GPS, telefone, cadastro ou permissão de localização. A confirmação de idade libera o acesso ao feed.</p>
-      <p className="muted">Após a confirmação, o servidor usa um cookie HttpOnly assinado e temporário para autorizar o carregamento das publicações. Não usamos fingerprinting nem rastreamento publicitário.</p>
+      <h1>Como verificamos o acesso</h1>
+      <p className="muted">Para aplicar a restrição regional, o provedor de hospedagem estima país, estado e cidade a partir do endereço IP da conexão. O site não solicita GPS, telefone, cadastro ou permissão de localização.</p>
+      <p className="muted">A localização por IP é aproximada: redes móveis, VPNs e proxies podem apontar outra cidade ou região. Ela não identifica o DDD real de um telefone. Se a localização não puder ser determinada com precisão suficiente, o conteúdo permanece indisponível até uma nova tentativa.</p>
+      <p className="muted">O provedor recebe o endereço IP para realizar essa estimativa; este aplicativo não armazena IPs completos. Após uma verificação permitida, o servidor mantém somente um cookie HttpOnly assinado por até 20 minutos, vinculado a um resumo criptográfico da região verificada. Não usamos fingerprinting nem rastreamento publicitário.</p>
       <a className="primary-button wide privacy-back" href="/">Voltar</a>
     </article>
     <span className="age-foot">ANINHA DELAROSA · PRIVACIDADE</span>
