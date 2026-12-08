@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run export",
+  "outputDirectory": "dist-public",
+  "framework": "vite",
+  "functions": {
+    "api/**/*.js": {
+      "includeFiles": "server/private-content.json"
+    }
+  }
+}

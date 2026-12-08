@@ -35,7 +35,7 @@ DM Sans para leitura de interface, legendas e metadados; Manrope em títulos, no
 - Modal possui semântica de diálogo, foco inicial, ciclo de Tab e Escape.
 - Legendas são texto simples escapado pelo React. Não há HTML injetado.
 - Curtidas são locais ao navegador: sem sincronização entre visitantes e sem alegação de contagem global. Valores de engajamento no admin são simulados.
-- Banco, admin e originais ficam no projeto local. A exportação contém JSON público e somente mídias de publicações publicadas.
+- Banco, admin e originais ficam no projeto local. A exportação inclui somente mídias de publicações publicadas; posts e configurações são servidos por funções protegidas e nunca ficam em JSON estático.
 - Cores e tokens ficam centralizados nas variáveis CSS. `prefers-reduced-motion` reduz animações.
 
 ## Referência técnica de design

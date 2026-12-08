@@ -1,0 +1,5306 @@
+[
+  {
+    "codigoIbge": "3300100",
+    "uf": "RJ",
+    "municipio": "ANGRA DOS REIS",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3300159",
+    "uf": "RJ",
+    "municipio": "APERIBÉ",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3300209",
+    "uf": "RJ",
+    "municipio": "ARARUAMA",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3300225",
+    "uf": "RJ",
+    "municipio": "AREAL",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3300233",
+    "uf": "RJ",
+    "municipio": "ARMAÇÃO DE BÚZIOS",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3300258",
+    "uf": "RJ",
+    "municipio": "ARRAIAL DO CABO",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3300308",
+    "uf": "RJ",
+    "municipio": "BARRA DO PIRAÍ",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3300407",
+    "uf": "RJ",
+    "municipio": "BARRA MANSA",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3300456",
+    "uf": "RJ",
+    "municipio": "BELFORD ROXO",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3300506",
+    "uf": "RJ",
+    "municipio": "BOM JARDIM",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3300605",
+    "uf": "RJ",
+    "municipio": "BOM JESUS DO ITABAPOANA",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3300704",
+    "uf": "RJ",
+    "municipio": "CABO FRIO",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3300803",
+    "uf": "RJ",
+    "municipio": "CACHOEIRAS DE MACACU",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3300902",
+    "uf": "RJ",
+    "municipio": "CAMBUCI",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3301009",
+    "uf": "RJ",
+    "municipio": "CAMPOS DOS GOYTACAZES",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3301108",
+    "uf": "RJ",
+    "municipio": "CANTAGALO",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3300936",
+    "uf": "RJ",
+    "municipio": "CARAPEBUS",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3301157",
+    "uf": "RJ",
+    "municipio": "CARDOSO MOREIRA",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3301207",
+    "uf": "RJ",
+    "municipio": "CARMO",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3301306",
+    "uf": "RJ",
+    "municipio": "CASIMIRO DE ABREU",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3300951",
+    "uf": "RJ",
+    "municipio": "COMENDADOR LEVY GASPARIAN",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3301405",
+    "uf": "RJ",
+    "municipio": "CONCEIÇÃO DE MACABU",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3301504",
+    "uf": "RJ",
+    "municipio": "CORDEIRO",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3301603",
+    "uf": "RJ",
+    "municipio": "DUAS BARRAS",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3301702",
+    "uf": "RJ",
+    "municipio": "DUQUE DE CAXIAS",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3301801",
+    "uf": "RJ",
+    "municipio": "ENGENHEIRO PAULO DE FRONTIN",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3301850",
+    "uf": "RJ",
+    "municipio": "GUAPIMIRIM",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3301876",
+    "uf": "RJ",
+    "municipio": "IGUABA GRANDE",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3301900",
+    "uf": "RJ",
+    "municipio": "ITABORAÍ",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3302007",
+    "uf": "RJ",
+    "municipio": "ITAGUAÍ",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3302056",
+    "uf": "RJ",
+    "municipio": "ITALVA",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3302106",
+    "uf": "RJ",
+    "municipio": "ITAOCARA",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3302205",
+    "uf": "RJ",
+    "municipio": "ITAPERUNA",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3302254",
+    "uf": "RJ",
+    "municipio": "ITATIAIA",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3302270",
+    "uf": "RJ",
+    "municipio": "JAPERI",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3302304",
+    "uf": "RJ",
+    "municipio": "LAJE DO MURIAÉ",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3302403",
+    "uf": "RJ",
+    "municipio": "MACAÉ",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3302452",
+    "uf": "RJ",
+    "municipio": "MACUCO",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3302502",
+    "uf": "RJ",
+    "municipio": "MAGÉ",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3302601",
+    "uf": "RJ",
+    "municipio": "MANGARATIBA",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3302700",
+    "uf": "RJ",
+    "municipio": "MARICÁ",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3302809",
+    "uf": "RJ",
+    "municipio": "MENDES",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3302858",
+    "uf": "RJ",
+    "municipio": "MESQUITA",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3302908",
+    "uf": "RJ",
+    "municipio": "MIGUEL PEREIRA",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3303005",
+    "uf": "RJ",
+    "municipio": "MIRACEMA",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3303104",
+    "uf": "RJ",
+    "municipio": "NATIVIDADE",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3303203",
+    "uf": "RJ",
+    "municipio": "NILÓPOLIS",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3303302",
+    "uf": "RJ",
+    "municipio": "NITERÓI",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3303401",
+    "uf": "RJ",
+    "municipio": "NOVA FRIBURGO",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3303500",
+    "uf": "RJ",
+    "municipio": "NOVA IGUAÇU",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3303609",
+    "uf": "RJ",
+    "municipio": "PARACAMBI",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3303708",
+    "uf": "RJ",
+    "municipio": "PARAÍBA DO SUL",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3303807",
+    "uf": "RJ",
+    "municipio": "PARATI",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3303856",
+    "uf": "RJ",
+    "municipio": "PATY DO ALFERES",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3303906",
+    "uf": "RJ",
+    "municipio": "PETRÓPOLIS",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3303955",
+    "uf": "RJ",
+    "municipio": "PINHEIRAL",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3304003",
+    "uf": "RJ",
+    "municipio": "PIRAÍ",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3304102",
+    "uf": "RJ",
+    "municipio": "PORCIÚNCULA",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3304110",
+    "uf": "RJ",
+    "municipio": "PORTO REAL",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3304128",
+    "uf": "RJ",
+    "municipio": "QUATIS",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3304144",
+    "uf": "RJ",
+    "municipio": "QUEIMADOS",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3304151",
+    "uf": "RJ",
+    "municipio": "QUISSAMÃ",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3304201",
+    "uf": "RJ",
+    "municipio": "RESENDE",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3304300",
+    "uf": "RJ",
+    "municipio": "RIO BONITO",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3304409",
+    "uf": "RJ",
+    "municipio": "RIO CLARO",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3304508",
+    "uf": "RJ",
+    "municipio": "RIO DAS FLORES",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3304524",
+    "uf": "RJ",
+    "municipio": "RIO DAS OSTRAS",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3304557",
+    "uf": "RJ",
+    "municipio": "RIO DE JANEIRO",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3304607",
+    "uf": "RJ",
+    "municipio": "SANTA MARIA MADALENA",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3304706",
+    "uf": "RJ",
+    "municipio": "SANTO ANTÔNIO DE PÁDUA",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3304805",
+    "uf": "RJ",
+    "municipio": "SÃO FIDÉLIS",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3304755",
+    "uf": "RJ",
+    "municipio": "SÃO FRANCISCO DE ITABAPOANA",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3304904",
+    "uf": "RJ",
+    "municipio": "SÃO GONÇALO",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3305000",
+    "uf": "RJ",
+    "municipio": "SÃO JOÃO DA BARRA",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3305109",
+    "uf": "RJ",
+    "municipio": "SÃO JOÃO DE MERITI",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3305133",
+    "uf": "RJ",
+    "municipio": "SÃO JOSÉ DE UBÁ",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3305158",
+    "uf": "RJ",
+    "municipio": "SÃO JOSÉ DO VALE DO RIO PRETO",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3305208",
+    "uf": "RJ",
+    "municipio": "SÃO PEDRO DA ALDEIA",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3305307",
+    "uf": "RJ",
+    "municipio": "SÃO SEBASTIÃO DO ALTO",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3305406",
+    "uf": "RJ",
+    "municipio": "SAPUCAIA",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3305505",
+    "uf": "RJ",
+    "municipio": "SAQUAREMA",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3305554",
+    "uf": "RJ",
+    "municipio": "SEROPÉDICA",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3305604",
+    "uf": "RJ",
+    "municipio": "SILVA JARDIM",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3305703",
+    "uf": "RJ",
+    "municipio": "SUMIDOURO",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3305752",
+    "uf": "RJ",
+    "municipio": "TANGUÁ",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3305802",
+    "uf": "RJ",
+    "municipio": "TERESÓPOLIS",
+    "ddd": "21"
+  },
+  {
+    "codigoIbge": "3305901",
+    "uf": "RJ",
+    "municipio": "TRAJANO DE MORAIS",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3306008",
+    "uf": "RJ",
+    "municipio": "TRÊS RIOS",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3306107",
+    "uf": "RJ",
+    "municipio": "VALENÇA",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3306156",
+    "uf": "RJ",
+    "municipio": "VARRE-SAI",
+    "ddd": "22"
+  },
+  {
+    "codigoIbge": "3306206",
+    "uf": "RJ",
+    "municipio": "VASSOURAS",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "3306305",
+    "uf": "RJ",
+    "municipio": "VOLTA REDONDA",
+    "ddd": "24"
+  },
+  {
+    "codigoIbge": "4300034",
+    "uf": "RS",
+    "municipio": "ACEGUA",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4300059",
+    "uf": "RS",
+    "municipio": "ÁGUA SANTA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4300109",
+    "uf": "RS",
+    "municipio": "AGUDO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4300208",
+    "uf": "RS",
+    "municipio": "AJURICABA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4300307",
+    "uf": "RS",
+    "municipio": "ALECRIM",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4300406",
+    "uf": "RS",
+    "municipio": "ALEGRETE",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4300455",
+    "uf": "RS",
+    "municipio": "ALEGRIA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4300471",
+    "uf": "RS",
+    "municipio": "ALMIRANTE TAMANDARE DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4300505",
+    "uf": "RS",
+    "municipio": "ALPESTRE",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4300554",
+    "uf": "RS",
+    "municipio": "ALTO ALEGRE",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4300570",
+    "uf": "RS",
+    "municipio": "ALTO FELIZ",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4300604",
+    "uf": "RS",
+    "municipio": "ALVORADA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4300638",
+    "uf": "RS",
+    "municipio": "AMARAL FERRADOR",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4300646",
+    "uf": "RS",
+    "municipio": "AMETISTA DO SUL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4300661",
+    "uf": "RS",
+    "municipio": "ANDRÉ DA ROCHA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4300703",
+    "uf": "RS",
+    "municipio": "ANTA GORDA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4300802",
+    "uf": "RS",
+    "municipio": "ANTÔNIO PRADO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4300851",
+    "uf": "RS",
+    "municipio": "ARAMBARÉ",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4300877",
+    "uf": "RS",
+    "municipio": "ARARICÁ",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4300901",
+    "uf": "RS",
+    "municipio": "ARATIBA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4301008",
+    "uf": "RS",
+    "municipio": "ARROIO DO MEIO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4301073",
+    "uf": "RS",
+    "municipio": "ARROIO DO PADRE",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4301057",
+    "uf": "RS",
+    "municipio": "ARROIO DO SAL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4301206",
+    "uf": "RS",
+    "municipio": "ARROIO DO TIGRE",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4301107",
+    "uf": "RS",
+    "municipio": "ARROIO DOS RATOS",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4301305",
+    "uf": "RS",
+    "municipio": "ARROIO GRANDE",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4301404",
+    "uf": "RS",
+    "municipio": "ARVOREZINHA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4301503",
+    "uf": "RS",
+    "municipio": "AUGUSTO PESTANA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4301552",
+    "uf": "RS",
+    "municipio": "ÁUREA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4301602",
+    "uf": "RS",
+    "municipio": "BAGÉ",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4301636",
+    "uf": "RS",
+    "municipio": "BALNEÁRIO PINHAL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4301651",
+    "uf": "RS",
+    "municipio": "BARÃO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4301701",
+    "uf": "RS",
+    "municipio": "BARÃO DE COTEGIPE",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4301750",
+    "uf": "RS",
+    "municipio": "BARÃO DO TRIUNFO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4301859",
+    "uf": "RS",
+    "municipio": "BARRA DO GUARITA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4301875",
+    "uf": "RS",
+    "municipio": "BARRA DO QUARAÍ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4301909",
+    "uf": "RS",
+    "municipio": "BARRA DO RIBEIRO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4301925",
+    "uf": "RS",
+    "municipio": "BARRA DO RIO AZUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4301958",
+    "uf": "RS",
+    "municipio": "BARRA FUNDA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4301800",
+    "uf": "RS",
+    "municipio": "BARRACÃO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4302006",
+    "uf": "RS",
+    "municipio": "BARROS CASSAL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4302055",
+    "uf": "RS",
+    "municipio": "BENJAMIN CONSTANT DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4302105",
+    "uf": "RS",
+    "municipio": "BENTO GONÇALVES",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4302154",
+    "uf": "RS",
+    "municipio": "BOA VISTA DAS MISSÕES",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4302204",
+    "uf": "RS",
+    "municipio": "BOA VISTA DO BURICÁ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4302220",
+    "uf": "RS",
+    "municipio": "BOA VISTA DO CADEADO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4302238",
+    "uf": "RS",
+    "municipio": "BOA VISTA DO INCRA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4302253",
+    "uf": "RS",
+    "municipio": "BOA VISTA DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4302303",
+    "uf": "RS",
+    "municipio": "BOM JESUS",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4302352",
+    "uf": "RS",
+    "municipio": "BOM PRINCÍPIO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4302378",
+    "uf": "RS",
+    "municipio": "BOM PROGRESSO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4302402",
+    "uf": "RS",
+    "municipio": "BOM RETIRO DO SUL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4302451",
+    "uf": "RS",
+    "municipio": "BOQUEIRÃO DO LEÃO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4302501",
+    "uf": "RS",
+    "municipio": "BOSSOROCA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4302584",
+    "uf": "RS",
+    "municipio": "BOZANO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4302600",
+    "uf": "RS",
+    "municipio": "BRAGA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4302659",
+    "uf": "RS",
+    "municipio": "BROCHIER",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4302709",
+    "uf": "RS",
+    "municipio": "BUTIÁ",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4302808",
+    "uf": "RS",
+    "municipio": "CAÇAPAVA DO SUL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4302907",
+    "uf": "RS",
+    "municipio": "CACEQUI",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4303004",
+    "uf": "RS",
+    "municipio": "CACHOEIRA DO SUL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4303103",
+    "uf": "RS",
+    "municipio": "CACHOEIRINHA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4303202",
+    "uf": "RS",
+    "municipio": "CACIQUE DOBLE",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4303301",
+    "uf": "RS",
+    "municipio": "CAIBATÉ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4303400",
+    "uf": "RS",
+    "municipio": "CAIÇARA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4303509",
+    "uf": "RS",
+    "municipio": "CAMAQUÃ",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4303558",
+    "uf": "RS",
+    "municipio": "CAMARGO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4303608",
+    "uf": "RS",
+    "municipio": "CAMBARÁ DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4303673",
+    "uf": "RS",
+    "municipio": "CAMPESTRE DA SERRA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4303707",
+    "uf": "RS",
+    "municipio": "CAMPINA DAS MISSÕES",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4303806",
+    "uf": "RS",
+    "municipio": "CAMPINAS DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4303905",
+    "uf": "RS",
+    "municipio": "CAMPO BOM",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4304002",
+    "uf": "RS",
+    "municipio": "CAMPO NOVO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4304101",
+    "uf": "RS",
+    "municipio": "CAMPOS BORGES",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4304200",
+    "uf": "RS",
+    "municipio": "CANDELÁRIA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4304309",
+    "uf": "RS",
+    "municipio": "CÂNDIDO GODÓI",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4304358",
+    "uf": "RS",
+    "municipio": "CANDIOTA",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4304408",
+    "uf": "RS",
+    "municipio": "CANELA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4304507",
+    "uf": "RS",
+    "municipio": "CANGUÇU",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4304606",
+    "uf": "RS",
+    "municipio": "CANOAS",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4304614",
+    "uf": "RS",
+    "municipio": "CANUDOS DO VALE",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4304622",
+    "uf": "RS",
+    "municipio": "CAPAO BONITO DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4304630",
+    "uf": "RS",
+    "municipio": "CAPÃO DA CANOA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4304655",
+    "uf": "RS",
+    "municipio": "CAPAO DO CIPO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4304663",
+    "uf": "RS",
+    "municipio": "CAPÃO DO LEÃO",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4304689",
+    "uf": "RS",
+    "municipio": "CAPELA DE SANTANA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4304697",
+    "uf": "RS",
+    "municipio": "CAPITÃO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4304671",
+    "uf": "RS",
+    "municipio": "CAPIVARI DO SUL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4304713",
+    "uf": "RS",
+    "municipio": "CARAÁ",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4304705",
+    "uf": "RS",
+    "municipio": "CARAZINHO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4304804",
+    "uf": "RS",
+    "municipio": "CARLOS BARBOSA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4304853",
+    "uf": "RS",
+    "municipio": "CARLOS GOMES",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4304903",
+    "uf": "RS",
+    "municipio": "CASCA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4304952",
+    "uf": "RS",
+    "municipio": "CASEIROS",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4305009",
+    "uf": "RS",
+    "municipio": "CATUÍPE",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4305108",
+    "uf": "RS",
+    "municipio": "CAXIAS DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4305116",
+    "uf": "RS",
+    "municipio": "CENTENÁRIO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4305124",
+    "uf": "RS",
+    "municipio": "CERRITO",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4305132",
+    "uf": "RS",
+    "municipio": "CERRO BRANCO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4305157",
+    "uf": "RS",
+    "municipio": "CERRO GRANDE",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4305173",
+    "uf": "RS",
+    "municipio": "CERRO GRANDE DO SUL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4305207",
+    "uf": "RS",
+    "municipio": "CERRO LARGO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4305306",
+    "uf": "RS",
+    "municipio": "CHAPADA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4305355",
+    "uf": "RS",
+    "municipio": "CHARQUEADAS",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4305371",
+    "uf": "RS",
+    "municipio": "CHARRUA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4305405",
+    "uf": "RS",
+    "municipio": "CHIAPETA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4305439",
+    "uf": "RS",
+    "municipio": "CHUÍ",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4305447",
+    "uf": "RS",
+    "municipio": "CHUVISCA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4305454",
+    "uf": "RS",
+    "municipio": "CIDREIRA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4305504",
+    "uf": "RS",
+    "municipio": "CIRÍACO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4305587",
+    "uf": "RS",
+    "municipio": "COLINAS",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4305603",
+    "uf": "RS",
+    "municipio": "COLORADO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4305702",
+    "uf": "RS",
+    "municipio": "CONDOR",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4305801",
+    "uf": "RS",
+    "municipio": "CONSTANTINA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4305835",
+    "uf": "RS",
+    "municipio": "COQUEIRO BAIXO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4305850",
+    "uf": "RS",
+    "municipio": "COQUEIROS DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4305871",
+    "uf": "RS",
+    "municipio": "CORONEL BARROS",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4305900",
+    "uf": "RS",
+    "municipio": "CORONEL BICACO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4305934",
+    "uf": "RS",
+    "municipio": "CORONEL PILAR",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4305959",
+    "uf": "RS",
+    "municipio": "COTIPORÃ",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4305975",
+    "uf": "RS",
+    "municipio": "COXILHA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4306007",
+    "uf": "RS",
+    "municipio": "CRISSIUMAL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4306056",
+    "uf": "RS",
+    "municipio": "CRISTAL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4306072",
+    "uf": "RS",
+    "municipio": "CRISTAL DO SUL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4306106",
+    "uf": "RS",
+    "municipio": "CRUZ ALTA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4306130",
+    "uf": "RS",
+    "municipio": "CRUZALTENSE",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4306205",
+    "uf": "RS",
+    "municipio": "CRUZEIRO DO SUL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4306304",
+    "uf": "RS",
+    "municipio": "DAVID CANABARRO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4306320",
+    "uf": "RS",
+    "municipio": "DERRUBADAS",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4306353",
+    "uf": "RS",
+    "municipio": "DEZESSEIS DE NOVEMBRO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4306379",
+    "uf": "RS",
+    "municipio": "DILERMANDO DE AGUIAR",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4306403",
+    "uf": "RS",
+    "municipio": "DOIS IRMÃOS",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4306429",
+    "uf": "RS",
+    "municipio": "DOIS IRMÃOS DAS MISSÕES",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4306452",
+    "uf": "RS",
+    "municipio": "DOIS LAJEADOS",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4306502",
+    "uf": "RS",
+    "municipio": "DOM FELICIANO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4306601",
+    "uf": "RS",
+    "municipio": "DOM PEDRITO",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4306551",
+    "uf": "RS",
+    "municipio": "DOM PEDRO DE ALCÂNTARA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4306700",
+    "uf": "RS",
+    "municipio": "DONA FRANCISCA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4306734",
+    "uf": "RS",
+    "municipio": "DOUTOR MAURÍCIO CARDOSO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4306759",
+    "uf": "RS",
+    "municipio": "DOUTOR RICARDO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4306767",
+    "uf": "RS",
+    "municipio": "ELDORADO DO SUL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4306809",
+    "uf": "RS",
+    "municipio": "ENCANTADO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4306908",
+    "uf": "RS",
+    "municipio": "ENCRUZILHADA DO SUL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4306924",
+    "uf": "RS",
+    "municipio": "ENGENHO VELHO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4306957",
+    "uf": "RS",
+    "municipio": "ENTRE RIOS DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4306932",
+    "uf": "RS",
+    "municipio": "ENTRE-IJUÍS",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4306973",
+    "uf": "RS",
+    "municipio": "EREBANGO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4307005",
+    "uf": "RS",
+    "municipio": "ERECHIM",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4307054",
+    "uf": "RS",
+    "municipio": "ERNESTINA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4307203",
+    "uf": "RS",
+    "municipio": "ERVAL GRANDE",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4307302",
+    "uf": "RS",
+    "municipio": "ERVAL SECO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4307401",
+    "uf": "RS",
+    "municipio": "ESMERALDA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4307450",
+    "uf": "RS",
+    "municipio": "ESPERANÇA DO SUL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4307500",
+    "uf": "RS",
+    "municipio": "ESPUMOSO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4307559",
+    "uf": "RS",
+    "municipio": "ESTAÇÃO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4307609",
+    "uf": "RS",
+    "municipio": "ESTÂNCIA VELHA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4307708",
+    "uf": "RS",
+    "municipio": "ESTEIO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4307807",
+    "uf": "RS",
+    "municipio": "ESTRELA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4307815",
+    "uf": "RS",
+    "municipio": "ESTRELA VELHA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4307831",
+    "uf": "RS",
+    "municipio": "EUGÊNIO DE CASTRO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4307864",
+    "uf": "RS",
+    "municipio": "FAGUNDES VARELA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4307906",
+    "uf": "RS",
+    "municipio": "FARROUPILHA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4308003",
+    "uf": "RS",
+    "municipio": "FAXINAL DO SOTURNO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4308052",
+    "uf": "RS",
+    "municipio": "FAXINALZINHO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4308078",
+    "uf": "RS",
+    "municipio": "FAZENDA VILANOVA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4308102",
+    "uf": "RS",
+    "municipio": "FELIZ",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4308201",
+    "uf": "RS",
+    "municipio": "FLORES DA CUNHA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4308250",
+    "uf": "RS",
+    "municipio": "FLORIANO PEIXOTO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4308300",
+    "uf": "RS",
+    "municipio": "FONTOURA XAVIER",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4308409",
+    "uf": "RS",
+    "municipio": "FORMIGUEIRO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4308433",
+    "uf": "RS",
+    "municipio": "FORQUETINHA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4308458",
+    "uf": "RS",
+    "municipio": "FORTALEZA DOS VALOS",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4308508",
+    "uf": "RS",
+    "municipio": "FREDERICO WESTPHALEN",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4308607",
+    "uf": "RS",
+    "municipio": "GARIBALDI",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4308656",
+    "uf": "RS",
+    "municipio": "GARRUCHOS",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4308706",
+    "uf": "RS",
+    "municipio": "GAURAMA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4308805",
+    "uf": "RS",
+    "municipio": "GENERAL CÂMARA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4308854",
+    "uf": "RS",
+    "municipio": "GENTIL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4308904",
+    "uf": "RS",
+    "municipio": "GETÚLIO VARGAS",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4309001",
+    "uf": "RS",
+    "municipio": "GIRUÁ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4309050",
+    "uf": "RS",
+    "municipio": "GLORINHA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4309100",
+    "uf": "RS",
+    "municipio": "GRAMADO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4309126",
+    "uf": "RS",
+    "municipio": "GRAMADO DOS LOUREIROS",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4309159",
+    "uf": "RS",
+    "municipio": "GRAMADO XAVIER",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4309209",
+    "uf": "RS",
+    "municipio": "GRAVATAÍ",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4309258",
+    "uf": "RS",
+    "municipio": "GUABIJU",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4309308",
+    "uf": "RS",
+    "municipio": "GUAÍBA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4309407",
+    "uf": "RS",
+    "municipio": "GUAPORÉ",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4309506",
+    "uf": "RS",
+    "municipio": "GUARANI DAS MISSÕES",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4309555",
+    "uf": "RS",
+    "municipio": "HARMONIA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4307104",
+    "uf": "RS",
+    "municipio": "HERVAL",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4309571",
+    "uf": "RS",
+    "municipio": "HERVEIRAS",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4309605",
+    "uf": "RS",
+    "municipio": "HORIZONTINA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4309654",
+    "uf": "RS",
+    "municipio": "HULHA NEGRA",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4309704",
+    "uf": "RS",
+    "municipio": "HUMAITÁ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4309753",
+    "uf": "RS",
+    "municipio": "IBARAMA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4309803",
+    "uf": "RS",
+    "municipio": "IBIAÇÁ",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4309902",
+    "uf": "RS",
+    "municipio": "IBIRAIARAS",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4309951",
+    "uf": "RS",
+    "municipio": "IBIRAPUITÃ",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4310009",
+    "uf": "RS",
+    "municipio": "IBIRUBÁ",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4310108",
+    "uf": "RS",
+    "municipio": "IGREJINHA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4310207",
+    "uf": "RS",
+    "municipio": "IJUÍ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4310306",
+    "uf": "RS",
+    "municipio": "ILÓPOLIS",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4310330",
+    "uf": "RS",
+    "municipio": "IMBÉ",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4310363",
+    "uf": "RS",
+    "municipio": "IMIGRANTE",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4310405",
+    "uf": "RS",
+    "municipio": "INDEPENDÊNCIA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4310413",
+    "uf": "RS",
+    "municipio": "INHACORÁ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4310439",
+    "uf": "RS",
+    "municipio": "IPÊ",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4310462",
+    "uf": "RS",
+    "municipio": "IPIRANGA DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4310504",
+    "uf": "RS",
+    "municipio": "IRAÍ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4310538",
+    "uf": "RS",
+    "municipio": "ITAARA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4310553",
+    "uf": "RS",
+    "municipio": "ITACURUBI",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4310579",
+    "uf": "RS",
+    "municipio": "ITAPUCA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4310603",
+    "uf": "RS",
+    "municipio": "ITAQUI",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4310652",
+    "uf": "RS",
+    "municipio": "ITATI",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4310702",
+    "uf": "RS",
+    "municipio": "ITATIBA DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4310751",
+    "uf": "RS",
+    "municipio": "IVORÁ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4310801",
+    "uf": "RS",
+    "municipio": "IVOTI",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4310850",
+    "uf": "RS",
+    "municipio": "JABOTICABA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4310876",
+    "uf": "RS",
+    "municipio": "JACUIZINHO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4310900",
+    "uf": "RS",
+    "municipio": "JACUTINGA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4311007",
+    "uf": "RS",
+    "municipio": "JAGUARÃO",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4311106",
+    "uf": "RS",
+    "municipio": "JAGUARI",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4311122",
+    "uf": "RS",
+    "municipio": "JAQUIRANA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4311130",
+    "uf": "RS",
+    "municipio": "JARI",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4311155",
+    "uf": "RS",
+    "municipio": "JÓIA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4311205",
+    "uf": "RS",
+    "municipio": "JÚLIO DE CASTILHOS",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4311239",
+    "uf": "RS",
+    "municipio": "LAGOA BONITA DO SUL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4311270",
+    "uf": "RS",
+    "municipio": "LAGOA DOS TRÊS CANTOS",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4311304",
+    "uf": "RS",
+    "municipio": "LAGOA VERMELHA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4311254",
+    "uf": "RS",
+    "municipio": "LAGOÃO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4311403",
+    "uf": "RS",
+    "municipio": "LAJEADO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4311429",
+    "uf": "RS",
+    "municipio": "LAJEADO DO BUGRE",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4311502",
+    "uf": "RS",
+    "municipio": "LAVRAS DO SUL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4311601",
+    "uf": "RS",
+    "municipio": "LIBERATO SALZANO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4311627",
+    "uf": "RS",
+    "municipio": "LINDOLFO COLLOR",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4311643",
+    "uf": "RS",
+    "municipio": "LINHA NOVA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4311718",
+    "uf": "RS",
+    "municipio": "MAÇAMBARA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4311700",
+    "uf": "RS",
+    "municipio": "MACHADINHO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4311734",
+    "uf": "RS",
+    "municipio": "MAMPITUBA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4311759",
+    "uf": "RS",
+    "municipio": "MANOEL VIANA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4311775",
+    "uf": "RS",
+    "municipio": "MAQUINÉ",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4311791",
+    "uf": "RS",
+    "municipio": "MARATÁ",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4311809",
+    "uf": "RS",
+    "municipio": "MARAU",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4311908",
+    "uf": "RS",
+    "municipio": "MARCELINO RAMOS",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4311981",
+    "uf": "RS",
+    "municipio": "MARIANA PIMENTEL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4312005",
+    "uf": "RS",
+    "municipio": "MARIANO MORO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4312054",
+    "uf": "RS",
+    "municipio": "MARQUES DE SOUZA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4312104",
+    "uf": "RS",
+    "municipio": "MATA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4312138",
+    "uf": "RS",
+    "municipio": "MATO CASTELHANO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4312153",
+    "uf": "RS",
+    "municipio": "MATO LEITÃO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4312179",
+    "uf": "RS",
+    "municipio": "MATO QUEIMADO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4312203",
+    "uf": "RS",
+    "municipio": "MAXIMILIANO DE ALMEIDA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4312252",
+    "uf": "RS",
+    "municipio": "MINAS DO LEÃO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4312302",
+    "uf": "RS",
+    "municipio": "MIRAGUAÍ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4312351",
+    "uf": "RS",
+    "municipio": "MONTAURI",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4312377",
+    "uf": "RS",
+    "municipio": "MONTE ALEGRE DOS CAMPOS",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4312385",
+    "uf": "RS",
+    "municipio": "MONTE BELO DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4312401",
+    "uf": "RS",
+    "municipio": "MONTENEGRO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4312427",
+    "uf": "RS",
+    "municipio": "MORMAÇO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4312443",
+    "uf": "RS",
+    "municipio": "MORRINHOS DO SUL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4312450",
+    "uf": "RS",
+    "municipio": "MORRO REDONDO",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4312476",
+    "uf": "RS",
+    "municipio": "MORRO REUTER",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4312500",
+    "uf": "RS",
+    "municipio": "MOSTARDAS",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4312609",
+    "uf": "RS",
+    "municipio": "MUÇUM",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4312617",
+    "uf": "RS",
+    "municipio": "MUITOS CAPÕES",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4312625",
+    "uf": "RS",
+    "municipio": "MULITERNO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4312658",
+    "uf": "RS",
+    "municipio": "NÃO-ME-TOQUE",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4312674",
+    "uf": "RS",
+    "municipio": "NICOLAU VERGUEIRO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4312708",
+    "uf": "RS",
+    "municipio": "NONOAI",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4312757",
+    "uf": "RS",
+    "municipio": "NOVA ALVORADA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4312807",
+    "uf": "RS",
+    "municipio": "NOVA ARAÇÁ",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4312906",
+    "uf": "RS",
+    "municipio": "NOVA BASSANO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4312955",
+    "uf": "RS",
+    "municipio": "NOVA BOA VISTA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4313003",
+    "uf": "RS",
+    "municipio": "NOVA BRÉSCIA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4313011",
+    "uf": "RS",
+    "municipio": "NOVA CANDELÁRIA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4313037",
+    "uf": "RS",
+    "municipio": "NOVA ESPERANÇA DO SUL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4313060",
+    "uf": "RS",
+    "municipio": "NOVA HARTZ",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4313086",
+    "uf": "RS",
+    "municipio": "NOVA PÁDUA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4313102",
+    "uf": "RS",
+    "municipio": "NOVA PALMA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4313201",
+    "uf": "RS",
+    "municipio": "NOVA PETRÓPOLIS",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4313300",
+    "uf": "RS",
+    "municipio": "NOVA PRATA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4313334",
+    "uf": "RS",
+    "municipio": "NOVA RAMADA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4313359",
+    "uf": "RS",
+    "municipio": "NOVA ROMA DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4313375",
+    "uf": "RS",
+    "municipio": "NOVA SANTA RITA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4313490",
+    "uf": "RS",
+    "municipio": "NOVO BARREIRO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4313391",
+    "uf": "RS",
+    "municipio": "NOVO CABRAIS",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4313409",
+    "uf": "RS",
+    "municipio": "NOVO HAMBURGO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4313425",
+    "uf": "RS",
+    "municipio": "NOVO MACHADO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4313441",
+    "uf": "RS",
+    "municipio": "NOVO TIRADENTES",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4313466",
+    "uf": "RS",
+    "municipio": "NOVO XINGU",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4313508",
+    "uf": "RS",
+    "municipio": "OSÓRIO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4313607",
+    "uf": "RS",
+    "municipio": "PAIM FILHO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4313656",
+    "uf": "RS",
+    "municipio": "PALMARES DO SUL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4313706",
+    "uf": "RS",
+    "municipio": "PALMEIRA DAS MISSÕES",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4313805",
+    "uf": "RS",
+    "municipio": "PALMITINHO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4313904",
+    "uf": "RS",
+    "municipio": "PANAMBI",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4313953",
+    "uf": "RS",
+    "municipio": "PÂNTANO GRANDE",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4314001",
+    "uf": "RS",
+    "municipio": "PARAÍ",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4314027",
+    "uf": "RS",
+    "municipio": "PARAÍSO DO SUL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4314035",
+    "uf": "RS",
+    "municipio": "PARECI NOVO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4314050",
+    "uf": "RS",
+    "municipio": "PAROBÉ",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4314068",
+    "uf": "RS",
+    "municipio": "PASSA SETE",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4314076",
+    "uf": "RS",
+    "municipio": "PASSO DO SOBRADO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4314100",
+    "uf": "RS",
+    "municipio": "PASSO FUNDO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4314134",
+    "uf": "RS",
+    "municipio": "PAULO BENTO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4314159",
+    "uf": "RS",
+    "municipio": "PAVERAMA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4314175",
+    "uf": "RS",
+    "municipio": "PEDRAS ALTAS",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4314209",
+    "uf": "RS",
+    "municipio": "PEDRO OSÓRIO",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4314308",
+    "uf": "RS",
+    "municipio": "PEJUÇARA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4314407",
+    "uf": "RS",
+    "municipio": "PELOTAS",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4314423",
+    "uf": "RS",
+    "municipio": "PICADA CAFÉ",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4314456",
+    "uf": "RS",
+    "municipio": "PINHAL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4314464",
+    "uf": "RS",
+    "municipio": "PINHAL DA SERRA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4314472",
+    "uf": "RS",
+    "municipio": "PINHAL GRANDE",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4314498",
+    "uf": "RS",
+    "municipio": "PINHEIRINHO DO VALE",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4314506",
+    "uf": "RS",
+    "municipio": "PINHEIRO MACHADO",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4314548",
+    "uf": "RS",
+    "municipio": "PINTO BANDEIRA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4314555",
+    "uf": "RS",
+    "municipio": "PIRAPÓ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4314605",
+    "uf": "RS",
+    "municipio": "PIRATINI",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4314704",
+    "uf": "RS",
+    "municipio": "PLANALTO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4314753",
+    "uf": "RS",
+    "municipio": "POÇO DAS ANTAS",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4314779",
+    "uf": "RS",
+    "municipio": "PONTÃO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4314787",
+    "uf": "RS",
+    "municipio": "PONTE PRETA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4314803",
+    "uf": "RS",
+    "municipio": "PORTÃO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4314902",
+    "uf": "RS",
+    "municipio": "PORTO ALEGRE",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4315008",
+    "uf": "RS",
+    "municipio": "PORTO LUCENA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4315057",
+    "uf": "RS",
+    "municipio": "PORTO MAUÁ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4315073",
+    "uf": "RS",
+    "municipio": "PORTO VERA CRUZ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4315107",
+    "uf": "RS",
+    "municipio": "PORTO XAVIER",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4315131",
+    "uf": "RS",
+    "municipio": "POUSO NOVO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4315149",
+    "uf": "RS",
+    "municipio": "PRESIDENTE LUCENA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4315156",
+    "uf": "RS",
+    "municipio": "PROGRESSO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4315172",
+    "uf": "RS",
+    "municipio": "PROTÁSIO ALVES",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4315206",
+    "uf": "RS",
+    "municipio": "PUTINGA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4315305",
+    "uf": "RS",
+    "municipio": "QUARAÍ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4315313",
+    "uf": "RS",
+    "municipio": "QUATRO IRMAOS",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4315321",
+    "uf": "RS",
+    "municipio": "QUEVEDOS",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4315354",
+    "uf": "RS",
+    "municipio": "QUINZE DE NOVEMBRO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4315404",
+    "uf": "RS",
+    "municipio": "REDENTORA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4315453",
+    "uf": "RS",
+    "municipio": "RELVADO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4315503",
+    "uf": "RS",
+    "municipio": "RESTINGA SECA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4315552",
+    "uf": "RS",
+    "municipio": "RIO DOS INDIOS",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4315602",
+    "uf": "RS",
+    "municipio": "RIO GRANDE",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4315701",
+    "uf": "RS",
+    "municipio": "RIO PARDO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4315750",
+    "uf": "RS",
+    "municipio": "RIOZINHO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4315800",
+    "uf": "RS",
+    "municipio": "ROCA SALES",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4315909",
+    "uf": "RS",
+    "municipio": "RODEIO BONITO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4315958",
+    "uf": "RS",
+    "municipio": "ROLADOR",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4316006",
+    "uf": "RS",
+    "municipio": "ROLANTE",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4316105",
+    "uf": "RS",
+    "municipio": "RONDA ALTA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4316204",
+    "uf": "RS",
+    "municipio": "RONDINHA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4316303",
+    "uf": "RS",
+    "municipio": "ROQUE GONZALES",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4316402",
+    "uf": "RS",
+    "municipio": "ROSÁRIO DO SUL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4316428",
+    "uf": "RS",
+    "municipio": "SAGRADA FAMÍLIA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4316436",
+    "uf": "RS",
+    "municipio": "SALDANHA MARINHO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4316451",
+    "uf": "RS",
+    "municipio": "SALTO DO JACUÍ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4316477",
+    "uf": "RS",
+    "municipio": "SALVADOR DAS MISSÕES",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4316501",
+    "uf": "RS",
+    "municipio": "SALVADOR DO SUL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4316600",
+    "uf": "RS",
+    "municipio": "SANANDUVA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4316709",
+    "uf": "RS",
+    "municipio": "SANTA BÁRBARA DO SUL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4316733",
+    "uf": "RS",
+    "municipio": "SANTA CECILIA DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4316758",
+    "uf": "RS",
+    "municipio": "SANTA CLARA DO SUL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4316808",
+    "uf": "RS",
+    "municipio": "SANTA CRUZ DO SUL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4316972",
+    "uf": "RS",
+    "municipio": "SANTA MARGARIDA DO SUL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4316907",
+    "uf": "RS",
+    "municipio": "SANTA MARIA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4316956",
+    "uf": "RS",
+    "municipio": "SANTA MARIA DO HERVAL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4317202",
+    "uf": "RS",
+    "municipio": "SANTA ROSA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4317251",
+    "uf": "RS",
+    "municipio": "SANTA TEREZA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4317301",
+    "uf": "RS",
+    "municipio": "SANTA VITÓRIA DO PALMAR",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4317004",
+    "uf": "RS",
+    "municipio": "SANTANA DA BOA VISTA",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4317103",
+    "uf": "RS",
+    "municipio": "SANTANA DO LIVRAMENTO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4317400",
+    "uf": "RS",
+    "municipio": "SANTIAGO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4317509",
+    "uf": "RS",
+    "municipio": "SANTO ÂNGELO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4317608",
+    "uf": "RS",
+    "municipio": "SANTO ANTÔNIO DA PATRULHA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4317707",
+    "uf": "RS",
+    "municipio": "SANTO ANTÔNIO DAS MISSÕES",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4317558",
+    "uf": "RS",
+    "municipio": "SANTO ANTÔNIO DO PALMA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4317756",
+    "uf": "RS",
+    "municipio": "SANTO ANTÔNIO DO PLANALTO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4317806",
+    "uf": "RS",
+    "municipio": "SANTO AUGUSTO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4317905",
+    "uf": "RS",
+    "municipio": "SANTO CRISTO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4317954",
+    "uf": "RS",
+    "municipio": "SANTO EXPEDITO DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4318002",
+    "uf": "RS",
+    "municipio": "SÃO BORJA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4318051",
+    "uf": "RS",
+    "municipio": "SÃO DOMINGOS DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4318101",
+    "uf": "RS",
+    "municipio": "SÃO FRANCISCO DE ASSIS",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4318200",
+    "uf": "RS",
+    "municipio": "SÃO FRANCISCO DE PAULA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4318309",
+    "uf": "RS",
+    "municipio": "SÃO GABRIEL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4318408",
+    "uf": "RS",
+    "municipio": "SÃO JERÔNIMO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4318424",
+    "uf": "RS",
+    "municipio": "SÃO JOÃO DA URTIGA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4318432",
+    "uf": "RS",
+    "municipio": "SÃO JOÃO DO POLÊSINE",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4318440",
+    "uf": "RS",
+    "municipio": "SÃO JORGE",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4318457",
+    "uf": "RS",
+    "municipio": "SÃO JOSÉ DAS MISSÕES",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4318465",
+    "uf": "RS",
+    "municipio": "SÃO JOSÉ DO HERVAL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4318481",
+    "uf": "RS",
+    "municipio": "SÃO JOSÉ DO HORTÊNCIO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4318499",
+    "uf": "RS",
+    "municipio": "SÃO JOSÉ DO INHACORÁ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4318507",
+    "uf": "RS",
+    "municipio": "SÃO JOSÉ DO NORTE",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4318606",
+    "uf": "RS",
+    "municipio": "SÃO JOSÉ DO OURO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4318614",
+    "uf": "RS",
+    "municipio": "SAO JOSE DO SUL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4318622",
+    "uf": "RS",
+    "municipio": "SÃO JOSÉ DOS AUSENTES",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4318705",
+    "uf": "RS",
+    "municipio": "SÃO LEOPOLDO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4318804",
+    "uf": "RS",
+    "municipio": "SÃO LOURENÇO DO SUL",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4318903",
+    "uf": "RS",
+    "municipio": "SÃO LUIZ GONZAGA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4319000",
+    "uf": "RS",
+    "municipio": "SÃO MARCOS",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4319109",
+    "uf": "RS",
+    "municipio": "SÃO MARTINHO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4319125",
+    "uf": "RS",
+    "municipio": "SÃO MARTINHO DA SERRA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4319158",
+    "uf": "RS",
+    "municipio": "SÃO MIGUEL DAS MISSÕES",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4319208",
+    "uf": "RS",
+    "municipio": "SÃO NICOLAU",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4319307",
+    "uf": "RS",
+    "municipio": "SÃO PAULO DAS MISSÕES",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4319356",
+    "uf": "RS",
+    "municipio": "SÃO PEDRO DA SERRA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4319364",
+    "uf": "RS",
+    "municipio": "SAO PEDRO DAS MISSÕES",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4319372",
+    "uf": "RS",
+    "municipio": "SÃO PEDRO DO BUTIÁ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4319406",
+    "uf": "RS",
+    "municipio": "SÃO PEDRO DO SUL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4319505",
+    "uf": "RS",
+    "municipio": "SÃO SEBASTIÃO DO CAÍ",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4319604",
+    "uf": "RS",
+    "municipio": "SÃO SEPÉ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4319703",
+    "uf": "RS",
+    "municipio": "SÃO VALENTIM",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4319711",
+    "uf": "RS",
+    "municipio": "SÃO VALENTIM DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4319737",
+    "uf": "RS",
+    "municipio": "SÃO VALÉRIO DO SUL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4319752",
+    "uf": "RS",
+    "municipio": "SÃO VENDELINO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4319802",
+    "uf": "RS",
+    "municipio": "SÃO VICENTE DO SUL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4319901",
+    "uf": "RS",
+    "municipio": "SAPIRANGA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4320008",
+    "uf": "RS",
+    "municipio": "SAPUCAIA DO SUL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4320107",
+    "uf": "RS",
+    "municipio": "SARANDI",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4320206",
+    "uf": "RS",
+    "municipio": "SEBERI",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4320230",
+    "uf": "RS",
+    "municipio": "SEDE NOVA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4320263",
+    "uf": "RS",
+    "municipio": "SEGREDO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4320305",
+    "uf": "RS",
+    "municipio": "SELBACH",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4320321",
+    "uf": "RS",
+    "municipio": "SENADOR SALGADO FILHO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4320354",
+    "uf": "RS",
+    "municipio": "SENTINELA DO SUL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4320404",
+    "uf": "RS",
+    "municipio": "SERAFINA CORRÊA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4320453",
+    "uf": "RS",
+    "municipio": "SÉRIO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4320503",
+    "uf": "RS",
+    "municipio": "SERTÃO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4320552",
+    "uf": "RS",
+    "municipio": "SERTÃO SANTANA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4320578",
+    "uf": "RS",
+    "municipio": "SETE DE SETEMBRO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4320602",
+    "uf": "RS",
+    "municipio": "SEVERIANO DE ALMEIDA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4320651",
+    "uf": "RS",
+    "municipio": "SILVEIRA MARTINS",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4320677",
+    "uf": "RS",
+    "municipio": "SINIMBU",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4320701",
+    "uf": "RS",
+    "municipio": "SOBRADINHO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4320800",
+    "uf": "RS",
+    "municipio": "SOLEDADE",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4320859",
+    "uf": "RS",
+    "municipio": "TABAÍ",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4320909",
+    "uf": "RS",
+    "municipio": "TAPEJARA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4321006",
+    "uf": "RS",
+    "municipio": "TAPERA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4321105",
+    "uf": "RS",
+    "municipio": "TAPES",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4321204",
+    "uf": "RS",
+    "municipio": "TAQUARA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4321303",
+    "uf": "RS",
+    "municipio": "TAQUARI",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4321329",
+    "uf": "RS",
+    "municipio": "TAQUARUÇU DO SUL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4321352",
+    "uf": "RS",
+    "municipio": "TAVARES",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4321402",
+    "uf": "RS",
+    "municipio": "TENENTE PORTELA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4321436",
+    "uf": "RS",
+    "municipio": "TERRA DE AREIA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4321451",
+    "uf": "RS",
+    "municipio": "TEUTÔNIA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4321469",
+    "uf": "RS",
+    "municipio": "TIO HUGO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4321477",
+    "uf": "RS",
+    "municipio": "TIRADENTES DO SUL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4321493",
+    "uf": "RS",
+    "municipio": "TOROPI",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4321501",
+    "uf": "RS",
+    "municipio": "TORRES",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4321600",
+    "uf": "RS",
+    "municipio": "TRAMANDAÍ",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4321626",
+    "uf": "RS",
+    "municipio": "TRAVESSEIRO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4321634",
+    "uf": "RS",
+    "municipio": "TRÊS ARROIOS",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4321667",
+    "uf": "RS",
+    "municipio": "TRÊS CACHOEIRAS",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4321709",
+    "uf": "RS",
+    "municipio": "TRÊS COROAS",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4321808",
+    "uf": "RS",
+    "municipio": "TRÊS DE MAIO",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4321832",
+    "uf": "RS",
+    "municipio": "TRÊS FORQUILHAS",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4321857",
+    "uf": "RS",
+    "municipio": "TRÊS PALMEIRAS",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4321907",
+    "uf": "RS",
+    "municipio": "TRÊS PASSOS",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4321956",
+    "uf": "RS",
+    "municipio": "TRINDADE DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4322004",
+    "uf": "RS",
+    "municipio": "TRIUNFO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4322103",
+    "uf": "RS",
+    "municipio": "TUCUNDUVA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4322152",
+    "uf": "RS",
+    "municipio": "TUNAS",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4322186",
+    "uf": "RS",
+    "municipio": "TUPANCI DO SUL",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4322202",
+    "uf": "RS",
+    "municipio": "TUPANCIRETÃ",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4322251",
+    "uf": "RS",
+    "municipio": "TUPANDI",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4322301",
+    "uf": "RS",
+    "municipio": "TUPARENDI",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4322327",
+    "uf": "RS",
+    "municipio": "TURUÇU",
+    "ddd": "53"
+  },
+  {
+    "codigoIbge": "4322343",
+    "uf": "RS",
+    "municipio": "UBIRETAMA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4322350",
+    "uf": "RS",
+    "municipio": "UNIÃO DA SERRA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4322376",
+    "uf": "RS",
+    "municipio": "UNISTALDA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4322400",
+    "uf": "RS",
+    "municipio": "URUGUAIANA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4322509",
+    "uf": "RS",
+    "municipio": "VACARIA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4322533",
+    "uf": "RS",
+    "municipio": "VALE DO SOL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4322541",
+    "uf": "RS",
+    "municipio": "VALE REAL",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4322525",
+    "uf": "RS",
+    "municipio": "VALE VERDE",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4322558",
+    "uf": "RS",
+    "municipio": "VANINI",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4322608",
+    "uf": "RS",
+    "municipio": "VENÂNCIO AIRES",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4322707",
+    "uf": "RS",
+    "municipio": "VERA CRUZ",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4322806",
+    "uf": "RS",
+    "municipio": "VERANÓPOLIS",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4322855",
+    "uf": "RS",
+    "municipio": "VESPASIANO CORREA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4322905",
+    "uf": "RS",
+    "municipio": "VIADUTOS",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4323002",
+    "uf": "RS",
+    "municipio": "VIAMÃO",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4323101",
+    "uf": "RS",
+    "municipio": "VICENTE DUTRA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4323200",
+    "uf": "RS",
+    "municipio": "VICTOR GRAEFF",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4323309",
+    "uf": "RS",
+    "municipio": "VILA FLORES",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4323358",
+    "uf": "RS",
+    "municipio": "VILA LÂNGARO",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4323408",
+    "uf": "RS",
+    "municipio": "VILA MARIA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4323457",
+    "uf": "RS",
+    "municipio": "VILA NOVA DO SUL",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4323507",
+    "uf": "RS",
+    "municipio": "VISTA ALEGRE",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4323606",
+    "uf": "RS",
+    "municipio": "VISTA ALEGRE DO PRATA",
+    "ddd": "54"
+  },
+  {
+    "codigoIbge": "4323705",
+    "uf": "RS",
+    "municipio": "VISTA GAÚCHA",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4323754",
+    "uf": "RS",
+    "municipio": "VITÓRIA DAS MISSÕES",
+    "ddd": "55"
+  },
+  {
+    "codigoIbge": "4323770",
+    "uf": "RS",
+    "municipio": "WESTFALIA",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4323804",
+    "uf": "RS",
+    "municipio": "XANGRI-LÁ",
+    "ddd": "51"
+  },
+  {
+    "codigoIbge": "4200051",
+    "uf": "SC",
+    "municipio": "ABDON BATISTA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4200101",
+    "uf": "SC",
+    "municipio": "ABELARDO LUZ",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4200200",
+    "uf": "SC",
+    "municipio": "AGROLÂNDIA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4200309",
+    "uf": "SC",
+    "municipio": "AGRONÔMICA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4200408",
+    "uf": "SC",
+    "municipio": "ÁGUA DOCE",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4200507",
+    "uf": "SC",
+    "municipio": "ÁGUAS DE CHAPECÓ",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4200556",
+    "uf": "SC",
+    "municipio": "ÁGUAS FRIAS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4200606",
+    "uf": "SC",
+    "municipio": "ÁGUAS MORNAS",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4200705",
+    "uf": "SC",
+    "municipio": "ALFREDO WAGNER",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4200754",
+    "uf": "SC",
+    "municipio": "ALTO BELA VISTA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4200804",
+    "uf": "SC",
+    "municipio": "ANCHIETA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4200903",
+    "uf": "SC",
+    "municipio": "ANGELINA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4201000",
+    "uf": "SC",
+    "municipio": "ANITA GARIBALDI",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4201109",
+    "uf": "SC",
+    "municipio": "ANITÁPOLIS",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4201208",
+    "uf": "SC",
+    "municipio": "ANTÔNIO CARLOS",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4201257",
+    "uf": "SC",
+    "municipio": "APIÚNA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4201273",
+    "uf": "SC",
+    "municipio": "ARABUTÃ",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4201307",
+    "uf": "SC",
+    "municipio": "ARAQUARI",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4201406",
+    "uf": "SC",
+    "municipio": "ARARANGUÁ",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4201505",
+    "uf": "SC",
+    "municipio": "ARMAZÉM",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4201604",
+    "uf": "SC",
+    "municipio": "ARROIO TRINTA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4201653",
+    "uf": "SC",
+    "municipio": "ARVOREDO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4201703",
+    "uf": "SC",
+    "municipio": "ASCURRA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4201802",
+    "uf": "SC",
+    "municipio": "ATALANTA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4201901",
+    "uf": "SC",
+    "municipio": "AURORA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4201950",
+    "uf": "SC",
+    "municipio": "BALNEÁRIO ARROIO DO SILVA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4202057",
+    "uf": "SC",
+    "municipio": "BALNEÁRIO BARRA DO SUL",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4202008",
+    "uf": "SC",
+    "municipio": "BALNEÁRIO CAMBORIÚ",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4202073",
+    "uf": "SC",
+    "municipio": "BALNEÁRIO GAIVOTA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4220000",
+    "uf": "SC",
+    "municipio": "BALNEÁRIO RINCÃO",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4202081",
+    "uf": "SC",
+    "municipio": "BANDEIRANTE",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4202099",
+    "uf": "SC",
+    "municipio": "BARRA BONITA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4202107",
+    "uf": "SC",
+    "municipio": "BARRA VELHA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4202131",
+    "uf": "SC",
+    "municipio": "BELA VISTA DO TOLDO",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4202156",
+    "uf": "SC",
+    "municipio": "BELMONTE",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4202206",
+    "uf": "SC",
+    "municipio": "BENEDITO NOVO",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4202305",
+    "uf": "SC",
+    "municipio": "BIGUAÇU",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4202404",
+    "uf": "SC",
+    "municipio": "BLUMENAU",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4202438",
+    "uf": "SC",
+    "municipio": "BOCAINA DO SUL",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4202503",
+    "uf": "SC",
+    "municipio": "BOM JARDIM DA SERRA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4202537",
+    "uf": "SC",
+    "municipio": "BOM JESUS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4202578",
+    "uf": "SC",
+    "municipio": "BOM JESUS DO OESTE",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4202602",
+    "uf": "SC",
+    "municipio": "BOM RETIRO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4202453",
+    "uf": "SC",
+    "municipio": "BOMBINHAS",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4202701",
+    "uf": "SC",
+    "municipio": "BOTUVERÁ",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4202800",
+    "uf": "SC",
+    "municipio": "BRAÇO DO NORTE",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4202859",
+    "uf": "SC",
+    "municipio": "BRAÇO DO TROMBUDO",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4202875",
+    "uf": "SC",
+    "municipio": "BRUNÓPOLIS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4202909",
+    "uf": "SC",
+    "municipio": "BRUSQUE",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4203006",
+    "uf": "SC",
+    "municipio": "CAÇADOR",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4203105",
+    "uf": "SC",
+    "municipio": "CAIBI",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4203154",
+    "uf": "SC",
+    "municipio": "CALMON",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4203204",
+    "uf": "SC",
+    "municipio": "CAMBORIÚ",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4203303",
+    "uf": "SC",
+    "municipio": "CAMPO ALEGRE",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4203402",
+    "uf": "SC",
+    "municipio": "CAMPO BELO DO SUL",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4203501",
+    "uf": "SC",
+    "municipio": "CAMPO ERÊ",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4203600",
+    "uf": "SC",
+    "municipio": "CAMPOS NOVOS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4203709",
+    "uf": "SC",
+    "municipio": "CANELINHA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4203808",
+    "uf": "SC",
+    "municipio": "CANOINHAS",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4203253",
+    "uf": "SC",
+    "municipio": "CAPÃO ALTO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4203907",
+    "uf": "SC",
+    "municipio": "CAPINZAL",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4203956",
+    "uf": "SC",
+    "municipio": "CAPIVARI DE BAIXO",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4204004",
+    "uf": "SC",
+    "municipio": "CATANDUVAS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4204103",
+    "uf": "SC",
+    "municipio": "CAXAMBU DO SUL",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4204152",
+    "uf": "SC",
+    "municipio": "CELSO RAMOS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4204178",
+    "uf": "SC",
+    "municipio": "CERRO NEGRO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4204194",
+    "uf": "SC",
+    "municipio": "CHAPADÃO DO LAGEADO",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4204202",
+    "uf": "SC",
+    "municipio": "CHAPECÓ",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4204251",
+    "uf": "SC",
+    "municipio": "COCAL DO SUL",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4204301",
+    "uf": "SC",
+    "municipio": "CONCÓRDIA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4204350",
+    "uf": "SC",
+    "municipio": "CORDILHEIRA ALTA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4204400",
+    "uf": "SC",
+    "municipio": "CORONEL FREITAS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4204459",
+    "uf": "SC",
+    "municipio": "CORONEL MARTINS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4204558",
+    "uf": "SC",
+    "municipio": "CORREIA PINTO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4204509",
+    "uf": "SC",
+    "municipio": "CORUPÁ",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4204608",
+    "uf": "SC",
+    "municipio": "CRICIÚMA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4204707",
+    "uf": "SC",
+    "municipio": "CUNHA PORÃ",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4204756",
+    "uf": "SC",
+    "municipio": "CUNHATAÍ",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4204806",
+    "uf": "SC",
+    "municipio": "CURITIBANOS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4204905",
+    "uf": "SC",
+    "municipio": "DESCANSO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4205001",
+    "uf": "SC",
+    "municipio": "DIONÍSIO CERQUEIRA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4205100",
+    "uf": "SC",
+    "municipio": "DONA EMMA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4205159",
+    "uf": "SC",
+    "municipio": "DOUTOR PEDRINHO",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4205175",
+    "uf": "SC",
+    "municipio": "ENTRE RIOS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4205191",
+    "uf": "SC",
+    "municipio": "ERMO",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4205209",
+    "uf": "SC",
+    "municipio": "ERVAL VELHO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4205308",
+    "uf": "SC",
+    "municipio": "FAXINAL DOS GUEDES",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4205357",
+    "uf": "SC",
+    "municipio": "FLOR DO SERTÃO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4205407",
+    "uf": "SC",
+    "municipio": "FLORIANÓPOLIS",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4205431",
+    "uf": "SC",
+    "municipio": "FORMOSA DO SUL",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4205456",
+    "uf": "SC",
+    "municipio": "FORQUILHINHA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4205506",
+    "uf": "SC",
+    "municipio": "FRAIBURGO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4205555",
+    "uf": "SC",
+    "municipio": "FREI ROGÉRIO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4205605",
+    "uf": "SC",
+    "municipio": "GALVÃO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4205704",
+    "uf": "SC",
+    "municipio": "GAROPABA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4205803",
+    "uf": "SC",
+    "municipio": "GARUVA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4205902",
+    "uf": "SC",
+    "municipio": "GASPAR",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4206009",
+    "uf": "SC",
+    "municipio": "GOVERNADOR CELSO RAMOS",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4206108",
+    "uf": "SC",
+    "municipio": "GRÃO PARÁ",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4206207",
+    "uf": "SC",
+    "municipio": "GRAVATAL",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4206306",
+    "uf": "SC",
+    "municipio": "GUABIRUBA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4206405",
+    "uf": "SC",
+    "municipio": "GUARACIABA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4206504",
+    "uf": "SC",
+    "municipio": "GUARAMIRIM",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4206603",
+    "uf": "SC",
+    "municipio": "GUARUJÁ DO SUL",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4206652",
+    "uf": "SC",
+    "municipio": "GUATAMBÚ",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4206702",
+    "uf": "SC",
+    "municipio": "HERVAL D'OESTE",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4206751",
+    "uf": "SC",
+    "municipio": "IBIAM",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4206801",
+    "uf": "SC",
+    "municipio": "IBICARÉ",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4206900",
+    "uf": "SC",
+    "municipio": "IBIRAMA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4207007",
+    "uf": "SC",
+    "municipio": "IÇARA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4207106",
+    "uf": "SC",
+    "municipio": "ILHOTA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4207205",
+    "uf": "SC",
+    "municipio": "IMARUÍ",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4207304",
+    "uf": "SC",
+    "municipio": "IMBITUBA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4207403",
+    "uf": "SC",
+    "municipio": "IMBUIA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4207502",
+    "uf": "SC",
+    "municipio": "INDAIAL",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4207577",
+    "uf": "SC",
+    "municipio": "IOMERÊ",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4207601",
+    "uf": "SC",
+    "municipio": "IPIRA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4207650",
+    "uf": "SC",
+    "municipio": "IPORÃ DO OESTE",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4207684",
+    "uf": "SC",
+    "municipio": "IPUAÇU",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4207700",
+    "uf": "SC",
+    "municipio": "IPUMIRIM",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4207759",
+    "uf": "SC",
+    "municipio": "IRACEMINHA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4207809",
+    "uf": "SC",
+    "municipio": "IRANI",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4207858",
+    "uf": "SC",
+    "municipio": "IRATI",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4207908",
+    "uf": "SC",
+    "municipio": "IRINEÓPOLIS",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4208005",
+    "uf": "SC",
+    "municipio": "ITÁ",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4208104",
+    "uf": "SC",
+    "municipio": "ITAIÓPOLIS",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4208203",
+    "uf": "SC",
+    "municipio": "ITAJAÍ",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4208302",
+    "uf": "SC",
+    "municipio": "ITAPEMA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4208401",
+    "uf": "SC",
+    "municipio": "ITAPIRANGA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4208450",
+    "uf": "SC",
+    "municipio": "ITAPOÁ",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4208500",
+    "uf": "SC",
+    "municipio": "ITUPORANGA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4208609",
+    "uf": "SC",
+    "municipio": "JABORÁ",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4208708",
+    "uf": "SC",
+    "municipio": "JACINTO MACHADO",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4208807",
+    "uf": "SC",
+    "municipio": "JAGUARUNA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4208906",
+    "uf": "SC",
+    "municipio": "JARAGUÁ DO SUL",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4208955",
+    "uf": "SC",
+    "municipio": "JARDINÓPOLIS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4209003",
+    "uf": "SC",
+    "municipio": "JOAÇABA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4209102",
+    "uf": "SC",
+    "municipio": "JOINVILLE",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4209151",
+    "uf": "SC",
+    "municipio": "JOSÉ BOITEUX",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4209177",
+    "uf": "SC",
+    "municipio": "JUPIÁ",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4209201",
+    "uf": "SC",
+    "municipio": "LACERDÓPOLIS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4209300",
+    "uf": "SC",
+    "municipio": "LAGES",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4209409",
+    "uf": "SC",
+    "municipio": "LAGUNA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4209458",
+    "uf": "SC",
+    "municipio": "LAJEADO GRANDE",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4209508",
+    "uf": "SC",
+    "municipio": "LAURENTINO",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4209607",
+    "uf": "SC",
+    "municipio": "LAURO MULLER",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4209706",
+    "uf": "SC",
+    "municipio": "LEBON RÉGIS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4209805",
+    "uf": "SC",
+    "municipio": "LEOBERTO LEAL",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4209854",
+    "uf": "SC",
+    "municipio": "LINDÓIA DO SUL",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4209904",
+    "uf": "SC",
+    "municipio": "LONTRAS",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4210001",
+    "uf": "SC",
+    "municipio": "LUIZ ALVES",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4210035",
+    "uf": "SC",
+    "municipio": "LUZERNA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4210050",
+    "uf": "SC",
+    "municipio": "MACIEIRA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4210100",
+    "uf": "SC",
+    "municipio": "MAFRA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4210209",
+    "uf": "SC",
+    "municipio": "MAJOR GERCINO",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4210308",
+    "uf": "SC",
+    "municipio": "MAJOR VIEIRA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4210407",
+    "uf": "SC",
+    "municipio": "MARACAJÁ",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4210506",
+    "uf": "SC",
+    "municipio": "MARAVILHA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4210555",
+    "uf": "SC",
+    "municipio": "MAREMA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4210605",
+    "uf": "SC",
+    "municipio": "MASSARANDUBA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4210704",
+    "uf": "SC",
+    "municipio": "MATOS COSTA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4210803",
+    "uf": "SC",
+    "municipio": "MELEIRO",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4210852",
+    "uf": "SC",
+    "municipio": "MIRIM DOCE",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4210902",
+    "uf": "SC",
+    "municipio": "MODELO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4211009",
+    "uf": "SC",
+    "municipio": "MONDAÍ",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4211058",
+    "uf": "SC",
+    "municipio": "MONTE CARLO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4211108",
+    "uf": "SC",
+    "municipio": "MONTE CASTELO",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4211207",
+    "uf": "SC",
+    "municipio": "MORRO DA FUMAÇA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4211256",
+    "uf": "SC",
+    "municipio": "MORRO GRANDE",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4211306",
+    "uf": "SC",
+    "municipio": "NAVEGANTES",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4211405",
+    "uf": "SC",
+    "municipio": "NOVA ERECHIM",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4211454",
+    "uf": "SC",
+    "municipio": "NOVA ITABERABA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4211504",
+    "uf": "SC",
+    "municipio": "NOVA TRENTO",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4211603",
+    "uf": "SC",
+    "municipio": "NOVA VENEZA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4211652",
+    "uf": "SC",
+    "municipio": "NOVO HORIZONTE",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4211702",
+    "uf": "SC",
+    "municipio": "ORLEANS",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4211751",
+    "uf": "SC",
+    "municipio": "OTACÍLIO COSTA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4211801",
+    "uf": "SC",
+    "municipio": "OURO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4211850",
+    "uf": "SC",
+    "municipio": "OURO VERDE",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4211876",
+    "uf": "SC",
+    "municipio": "PAIAL",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4211892",
+    "uf": "SC",
+    "municipio": "PAINEL",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4211900",
+    "uf": "SC",
+    "municipio": "PALHOÇA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4212007",
+    "uf": "SC",
+    "municipio": "PALMA SOLA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4212056",
+    "uf": "SC",
+    "municipio": "PALMEIRA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4212106",
+    "uf": "SC",
+    "municipio": "PALMITOS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4212205",
+    "uf": "SC",
+    "municipio": "PAPANDUVA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4212239",
+    "uf": "SC",
+    "municipio": "PARAÍSO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4212254",
+    "uf": "SC",
+    "municipio": "PASSO DE TORRES",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4212270",
+    "uf": "SC",
+    "municipio": "PASSOS MAIA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4212304",
+    "uf": "SC",
+    "municipio": "PAULO LOPES",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4212403",
+    "uf": "SC",
+    "municipio": "PEDRAS GRANDES",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4212502",
+    "uf": "SC",
+    "municipio": "PENHA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4212601",
+    "uf": "SC",
+    "municipio": "PERITIBA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4212650",
+    "uf": "SC",
+    "municipio": "PESCARIA BRAVA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4212700",
+    "uf": "SC",
+    "municipio": "PETROLÂNDIA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4212809",
+    "uf": "SC",
+    "municipio": "PIÇARRAS",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4212908",
+    "uf": "SC",
+    "municipio": "PINHALZINHO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4213005",
+    "uf": "SC",
+    "municipio": "PINHEIRO PRETO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4213104",
+    "uf": "SC",
+    "municipio": "PIRATUBA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4213153",
+    "uf": "SC",
+    "municipio": "PLANALTO ALEGRE",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4213203",
+    "uf": "SC",
+    "municipio": "POMERODE",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4213302",
+    "uf": "SC",
+    "municipio": "PONTE ALTA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4213351",
+    "uf": "SC",
+    "municipio": "PONTE ALTA DO NORTE",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4213401",
+    "uf": "SC",
+    "municipio": "PONTE SERRADA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4213500",
+    "uf": "SC",
+    "municipio": "PORTO BELO",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4213609",
+    "uf": "SC",
+    "municipio": "PORTO UNIÃO",
+    "ddd": "42"
+  },
+  {
+    "codigoIbge": "4213708",
+    "uf": "SC",
+    "municipio": "POUSO REDONDO",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4213807",
+    "uf": "SC",
+    "municipio": "PRAIA GRANDE",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4213906",
+    "uf": "SC",
+    "municipio": "PRESIDENTE CASTELO BRANCO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4214003",
+    "uf": "SC",
+    "municipio": "PRESIDENTE GETÚLIO",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4214102",
+    "uf": "SC",
+    "municipio": "PRESIDENTE NEREU",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4214151",
+    "uf": "SC",
+    "municipio": "PRINCESA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4214201",
+    "uf": "SC",
+    "municipio": "QUILOMBO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4214300",
+    "uf": "SC",
+    "municipio": "RANCHO QUEIMADO",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4214409",
+    "uf": "SC",
+    "municipio": "RIO DAS ANTAS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4214508",
+    "uf": "SC",
+    "municipio": "RIO DO CAMPO",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4214607",
+    "uf": "SC",
+    "municipio": "RIO DO OESTE",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4214805",
+    "uf": "SC",
+    "municipio": "RIO DO SUL",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4214706",
+    "uf": "SC",
+    "municipio": "RIO DOS CEDROS",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4214904",
+    "uf": "SC",
+    "municipio": "RIO FORTUNA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4215000",
+    "uf": "SC",
+    "municipio": "RIO NEGRINHO",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4215059",
+    "uf": "SC",
+    "municipio": "RIO RUFINO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4215075",
+    "uf": "SC",
+    "municipio": "RIQUEZA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4215109",
+    "uf": "SC",
+    "municipio": "RODEIO",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4215208",
+    "uf": "SC",
+    "municipio": "ROMELÂNDIA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4215307",
+    "uf": "SC",
+    "municipio": "SALETE",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4215356",
+    "uf": "SC",
+    "municipio": "SALTINHO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4215406",
+    "uf": "SC",
+    "municipio": "SALTO VELOSO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4215455",
+    "uf": "SC",
+    "municipio": "SANGÃO",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4215505",
+    "uf": "SC",
+    "municipio": "SANTA CECÍLIA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4215554",
+    "uf": "SC",
+    "municipio": "SANTA HELENA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4215604",
+    "uf": "SC",
+    "municipio": "SANTA ROSA DE LIMA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4215653",
+    "uf": "SC",
+    "municipio": "SANTA ROSA DO SUL",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4215679",
+    "uf": "SC",
+    "municipio": "SANTA TEREZINHA",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4215687",
+    "uf": "SC",
+    "municipio": "SANTA TEREZINHA DO PROGRESSO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4215695",
+    "uf": "SC",
+    "municipio": "SANTIAGO DO SUL",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4215703",
+    "uf": "SC",
+    "municipio": "SANTO AMARO DA IMPERATRIZ",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4215802",
+    "uf": "SC",
+    "municipio": "SÃO BENTO DO SUL",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4215752",
+    "uf": "SC",
+    "municipio": "SÃO BERNARDINO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4215901",
+    "uf": "SC",
+    "municipio": "SÃO BONIFÁCIO",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4216008",
+    "uf": "SC",
+    "municipio": "SÃO CARLOS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4216057",
+    "uf": "SC",
+    "municipio": "SÃO CRISTOVÃO DO SUL",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4216107",
+    "uf": "SC",
+    "municipio": "SÃO DOMINGOS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4216206",
+    "uf": "SC",
+    "municipio": "SÃO FRANCISCO DO SUL",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4216305",
+    "uf": "SC",
+    "municipio": "SÃO JOÃO BATISTA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4216354",
+    "uf": "SC",
+    "municipio": "SÃO JOÃO DO ITAPERIÚ",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4216255",
+    "uf": "SC",
+    "municipio": "SÃO JOÃO DO OESTE",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4216404",
+    "uf": "SC",
+    "municipio": "SÃO JOÃO DO SUL",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4216503",
+    "uf": "SC",
+    "municipio": "SÃO JOAQUIM",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4216602",
+    "uf": "SC",
+    "municipio": "SÃO JOSÉ",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4216701",
+    "uf": "SC",
+    "municipio": "SÃO JOSÉ DO CEDRO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4216800",
+    "uf": "SC",
+    "municipio": "SÃO JOSÉ DO CERRITO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4216909",
+    "uf": "SC",
+    "municipio": "SÃO LOURENÇO DO OESTE",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4217006",
+    "uf": "SC",
+    "municipio": "SÃO LUDGERO",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4217105",
+    "uf": "SC",
+    "municipio": "SÃO MARTINHO",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4217204",
+    "uf": "SC",
+    "municipio": "SÃO MIGUEL D'OESTE",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4217154",
+    "uf": "SC",
+    "municipio": "SÃO MIGUEL DA BOA VISTA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4217253",
+    "uf": "SC",
+    "municipio": "SÃO PEDRO DE ALCÂNTARA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4217303",
+    "uf": "SC",
+    "municipio": "SAUDADES",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4217402",
+    "uf": "SC",
+    "municipio": "SCHROEDER",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4217501",
+    "uf": "SC",
+    "municipio": "SEARA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4217550",
+    "uf": "SC",
+    "municipio": "SERRA ALTA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4217600",
+    "uf": "SC",
+    "municipio": "SIDERÓPOLIS",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4217709",
+    "uf": "SC",
+    "municipio": "SOMBRIO",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4217758",
+    "uf": "SC",
+    "municipio": "SUL BRASIL",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4217808",
+    "uf": "SC",
+    "municipio": "TAIÓ",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4217907",
+    "uf": "SC",
+    "municipio": "TANGARÁ",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4217956",
+    "uf": "SC",
+    "municipio": "TIGRINHOS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4218004",
+    "uf": "SC",
+    "municipio": "TIJUCAS",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4218103",
+    "uf": "SC",
+    "municipio": "TIMBÉ DO SUL",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4218202",
+    "uf": "SC",
+    "municipio": "TIMBÓ",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4218251",
+    "uf": "SC",
+    "municipio": "TIMBÓ GRANDE",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4218301",
+    "uf": "SC",
+    "municipio": "TRÊS BARRAS",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4218350",
+    "uf": "SC",
+    "municipio": "TREVISO",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4218400",
+    "uf": "SC",
+    "municipio": "TREZE DE MAIO",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4218509",
+    "uf": "SC",
+    "municipio": "TREZE TÍLIAS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4218608",
+    "uf": "SC",
+    "municipio": "TROMBUDO CENTRAL",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4218707",
+    "uf": "SC",
+    "municipio": "TUBARÃO",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4218756",
+    "uf": "SC",
+    "municipio": "TUNÁPOLIS",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4218806",
+    "uf": "SC",
+    "municipio": "TURVO",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4218855",
+    "uf": "SC",
+    "municipio": "UNIÃO DO OESTE",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4218905",
+    "uf": "SC",
+    "municipio": "URUBICI",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4218954",
+    "uf": "SC",
+    "municipio": "URUPEMA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4219002",
+    "uf": "SC",
+    "municipio": "URUSSANGA",
+    "ddd": "48"
+  },
+  {
+    "codigoIbge": "4219101",
+    "uf": "SC",
+    "municipio": "VARGEÃO",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4219150",
+    "uf": "SC",
+    "municipio": "VARGEM",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4219176",
+    "uf": "SC",
+    "municipio": "VARGEM BONITA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4219200",
+    "uf": "SC",
+    "municipio": "VIDAL RAMOS",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4219309",
+    "uf": "SC",
+    "municipio": "VIDEIRA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4219358",
+    "uf": "SC",
+    "municipio": "VITOR MEIRELES",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4219408",
+    "uf": "SC",
+    "municipio": "WITMARSUM",
+    "ddd": "47"
+  },
+  {
+    "codigoIbge": "4219507",
+    "uf": "SC",
+    "municipio": "XANXERÊ",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4219606",
+    "uf": "SC",
+    "municipio": "XAVANTINA",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4219705",
+    "uf": "SC",
+    "municipio": "XAXIM",
+    "ddd": "49"
+  },
+  {
+    "codigoIbge": "4219853",
+    "uf": "SC",
+    "municipio": "ZORTÉA",
+    "ddd": "49"
+  }
+]
