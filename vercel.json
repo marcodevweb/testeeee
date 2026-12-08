@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "npm run export",
+  "buildCommand": "npm run setup && npm run export",
   "outputDirectory": "dist-public",
   "framework": "vite",
   "functions": {

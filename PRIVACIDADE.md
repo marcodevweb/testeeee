@@ -1,7 +1,5 @@
-# Privacidade e restrição regional
+# Privacidade
 
-Para aplicar a restrição regional, a hospedagem estima país, estado e cidade a partir do IP da conexão. O site não solicita GPS, telefone, conta, cadastro ou permissão do navegador.
+O site não solicita GPS, telefone, cadastro ou permissão de localização. A confirmação de idade libera o feed.
 
-A localização por IP é aproximada. Redes móveis, VPNs e proxies podem indicar outra cidade ou região; essa estimativa não identifica o DDD real de um telefone. Se a localização não puder ser determinada com precisão suficiente, o feed continua bloqueado até uma nova tentativa.
-
-O provedor de hospedagem recebe o IP para estimar a localização e pode tratá-lo segundo sua própria política. O aplicativo não grava IPs completos. Uma autorização cria um cookie HttpOnly assinado com duração de 20 minutos, que contém somente um hash do escopo regional verificado. O cookie é revalidado nas rotas de dados, links e arquivos. Não há fingerprinting ou rastreamento publicitário.
+Após a confirmação, um cookie HttpOnly assinado e temporário autoriza as rotas de publicações, configurações, links e mídia. Não há fingerprinting nem rastreamento publicitário. O banco SQLite e os arquivos originais ficam locais; só as publicações explicitamente marcadas como publicadas e suas mídias processadas entram na exportação pública.

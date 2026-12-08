@@ -1,4 +1,6 @@
 import {createHash, createHmac, timingSafeEqual} from 'node:crypto';
+import fs from 'node:fs';
+import path from 'node:path';
 import {classifyLocation, getTrustedLocation} from './geography.js';
 import {authorizationScope} from '../config/access-scope.js';
 
@@ -8,8 +10,12 @@ const rateWindows = new Map();
 
 export function accessSecret() {
   const value = process.env.ACCESS_SESSION_SECRET || '';
-  if (value.length < 32) throw new Error('ACCESS_SESSION_SECRET precisa ter pelo menos 32 caracteres.');
-  return value;
+  if (value.length >= 32) return value;
+  try {
+    const bundled = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'server', 'private-content.json'), 'utf8')).sessionSecret;
+    if (typeof bundled === 'string' && bundled.length >= 32) return bundled;
+  } catch {}
+  throw new Error('Segredo de sessão indisponível.');
 }
 
 function signature(value, secret = accessSecret()) {
